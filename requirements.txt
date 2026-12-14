@@ -1,0 +1,10 @@
+# Packages needed to run Tan_LinearRegression.ipynb
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+jupyter
